@@ -2,7 +2,7 @@
 """Write the redo16 one-line joke to /output/entry.txt."""
 from pathlib import Path
 
-LINE = "My fridge door seals so tight it suctioned to my hand, so my midnight cheese now takes a tug-of-war with the crisper drawer."
+LINE = "My smart fridge door suctioned my hand at midnight, so the cheese now comes with a tug-of-war in the crisper drawer."
 
 
 def main() -> None:
